@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">NETFLIX</div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#trending">TV Shows</a>
+            <a href="#movies">Movies</a>
+            <a href="#popular">My List</a>
+        </nav>
+
+        <div class="nav-right">
+            <input type="text" id="search" placeholder="Search movies...">
+            <span>👤</span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>STRANGER THINGS</h1>
+
+            <p>
+                A group of young friends discovers
+                mysterious supernatural forces
+                in their small town.
+            </p>
+
+            <div class="buttons">
+                <button class="play-btn" onclick="playMovie()">
+                    ▶ Play
+                </button>
+
+                <button class="info-btn" onclick="showInfo()">
+                    ℹ More Info
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movie Sections -->
+    <main>
+        <section class="movie-section" id="trending">
+            <h2>Trending Now</h2>
+            <div class="movie-container" id="trendingMovies"></div>
+        </section>
+
+        <section class="movie-section" id="movies">
+            <h2>Popular Movies</h2>
+            <div class="movie-container" id="popularMovies"></div>
+        </section>
+
+        <section class="movie-section" id="popular">
+            <h2>Top Picks For You</h2>
+            <div class="movie-container" id="topMovies"></div>
+        </section>
+    </main>
+
+    <!-- Movie Information Popup -->
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">✖</span>
+            <h2>STRANGER THINGS</h2>
+            <p>
+                Experience mystery, adventure and
+                supernatural events in Hawkins.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Netflix Clone | Created with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
